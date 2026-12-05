@@ -1,7 +1,7 @@
 
 ![logo](https://raw.githubusercontent.com/HexoMod/Mob-Locator/master/img/mod.png "")
 
-[Mob Locator](https://www.curseforge.com/minecraft/mc-mods/mob-locator) helps you find the mobs around you, even through walls, by adding an overlay of the color of your choice.
+[Mob Locator](https://www.curseforge.com/minecraft/mc-mods/mobs-locator) helps you find the mobs around you, even through walls, by adding an overlay of the color of your choice.
 
 ![](https://raw.githubusercontent.com/HexoMod/Mob-Locator/master/img/screenshot01.png)
 
